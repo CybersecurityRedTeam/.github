@@ -28,6 +28,7 @@ Every technique has two sides: how it is abused and what it leaves behind.
 
 ## `> cat ./arsenal`
 
+- [Free SOC & Red Team Detection Cheatsheet](https://norte12.gumroad.com/l/soc-cheatsheet-free): 2-page PDF
 - [ad-detection-samples](https://github.com/CybersecurityRedTeam/ad-detection-samples): free Sigma rules (experimental, test before production)
 - [Active Directory & BloodHound Defense Toolkit](https://norte12.gumroad.com/l/ad-bloodhound-defense-toolkit-2026): full paid toolkit
 

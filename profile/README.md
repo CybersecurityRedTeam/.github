@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://cybersecurityredteam.com"><img src="https://img.shields.io/badge/Web-cybersecurityredteam.com-ff3b3b?style=for-the-badge&labelColor=0d1117" alt="Website"></a>
-  <a href="https://youtube.com/@CybersecurityRedTeam"><img src="https://img.shields.io/badge/YouTube-Watch-ff3b3b?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube"></a>
-  <a href="https://x.com/CyberSecRedTeam"><img src="https://img.shields.io/badge/X-Follow-ff3b3b?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117" alt="X"></a>
+  <a href="https://cybersecurityredteam.com"><img src="btn-web.svg" alt="Website" height="36"></a>
+  <a href="https://youtube.com/@CybersecurityRedTeam"><img src="btn-youtube.svg" alt="YouTube" height="36"></a>
+  <a href="https://x.com/CyberSecRedTeam"><img src="btn-x.svg" alt="X" height="36"></a>
 </p>
 
 ## `> ./attack-and-detect`
